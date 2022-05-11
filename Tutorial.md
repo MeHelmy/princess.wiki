@@ -33,11 +33,11 @@ Starting with a capture sample, we will identify SNVs, indels,  SVs, and their h
 ## 	Create environment 
 `conda create --name princess_env python=3.7`
 
-## 	Install Snakemake  and other tools we will need
-`conda activate princess_env`   
-`conda install snakemake=5.7.1`   
-`conda install pyyaml`  
-`conda install bcftools` # for SNVs and SVs in depth analysis   
+## 	Install Snakemake  and the tools we will need 
+`conda activate princess_env` 
+`conda install snakemake=5.7.1` 
+`conda install pyyaml` 
+`conda install bcftools` # for SNVs and SVs in depth analysis 
 `conda install bedtools` # for bed files intersection 
 
 ## 	Download Princess
@@ -60,7 +60,7 @@ log
 PrincessLog.txt
 result
 snake_log
-statitics
+statistics
  
 ### In the ‘benchmark/align/minimap’ directory, can you identify the run time of the mapping process?
 
@@ -91,7 +91,7 @@ N50: 29994
 `cd statitics/minimap`
 `cat data.stat| grep ^SN | cut -f 2-`
 
-##### What is the number of “reads mapped”? compare to the number of raw reads from  statitics/raw_reads/reads_stat.txt.
+##### What is the number of “reads mapped”? Compare to the number of raw reads from  statistics/raw_reads/reads_stat.txt.
 ##### What is the “average quality” of mapped reads? The number of reads with a mapping quality of zero, “reads MQ0”?
 
 ### SV basic statistics 
@@ -121,7 +121,7 @@ N50: 29994
 \
 &nbsp;
 
-# So far all the analysis we got is directly from princess, now let us use other tools to get more informatin about our results.
+# So far all the analysis we got is directly from princess, now let us use other tools to get more information about our results.
 
 ### Select the heterozygote SNPs, How many are they?
 
@@ -138,32 +138,16 @@ _Note_: gene is located on chromosome 16 starts at 67952369 and ends at 67976758
 ##### How many of those could not we phase?
 `bcftools view -r 16:67952369-67976758 minimap.phased.SNVs.vcf.gz | bcftools view -H -P | wc -l`
 
-### For the same gene How many phase blocks are there? and what is the phase block number?
+### For the same gene, How many phase blocks are there? And what is the phase block number?
 
 `bcftools view -r 16:67952369-67976758 minimap.phased.SNVs.vcf.gz | bcftools query -f '[%PS]\n' | sort | uniq -c` # 15 67965575
 
 
+### Do we identified an SV in this location `5:57679993-57686103`?
 
-* How many Deletions do we detect in the SV file 
-* Are there other SVs? What is their count?
+`bcftools view -r 5:57679993-57686103 minimap.SVs.phased.vcf.gz | less`
 
-From the result file, how many SVs did we detect?
+##### what is the SV type, is it phased? 
 
-Answer:
-
-Grep -v “^#” sniffles.vcf
-
-What is the number of each identified SV?
-
-Bcftools query -f ‘%SVTYPE\n’ vcf | sort | uniq -c
-
-
-
-* Is gene XX affected by any SV? If so, what kind of SV it is?
-* Target vs. target ration
-
-Starting from the bam xx file from the result, using the bed file xx to identify number of reads aligned in targeted regions:
-
-Answer:
-
-Mosedpth -by -f …..
+___Bonus___: 
+If you identified SV in the previous location, try to take a look in the IGV using the bam file `minimap.hap.bam` and color reads by tag `HP`
