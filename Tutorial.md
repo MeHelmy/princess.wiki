@@ -33,9 +33,9 @@ Starting with a capture sample, we will identify SNVs, indels,  SVs, and their h
 ## 	Create environment 
 `conda create --name princess_env python=3.7`
 
-## 	Install Snakemake  and othe tools we will need
-`conda activate princess_env`. 
-`conda install snakemake=5.7.1`.   
+## 	Install Snakemake  and other tools we will need
+`conda activate princess_env`   
+`conda install snakemake=5.7.1`   
 `conda install pyyaml`  
 `conda install bcftools` # for SNVs and SVs in depth analysis 
 `conda install bedtools` # for bed files intersection 
