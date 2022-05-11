@@ -39,7 +39,7 @@ Starting with a capture sample, we will identify SNVs, indels,  SVs, and their h
 `conda install pyyaml`  
 `conda install bcftools` # for SNVs and SVs in depth analysis   
 `conda install bedtools` # for bed files intersection 
-`conda install mosdepth` # Coverage analysis 
+
 ## 	Download Princess
 git clone [https://github.com/MeHelmy/princess.git](https://github.com/MeHelmy/princess.git)
 `chmod +x install.sh`
