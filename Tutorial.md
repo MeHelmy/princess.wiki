@@ -1,4 +1,3 @@
-
 # What you will learn
 * Build a basic understanding of Princess workflow
 * Analyzing long-reads like PacBio HiFi or Oxford Nanopore (ONT)
@@ -56,12 +55,12 @@ git clone [https://github.com/MeHelmy/princess.git](https://github.com/MeHelmy/p
 # Questions
 ### How many folders can you see in the analysis directory, what are they called?
 
-Benchmark
+benchmark
 log
 PrincessLog.txt
 result
 snake_log
-statistics
+statitics
  
 ### In the ‘benchmark/align/minimap’ directory, can you identify the run time of the mapping process?
 
@@ -92,7 +91,7 @@ N50: 29994
 `cd statitics/minimap`
 `cat data.stat| grep ^SN | cut -f 2-`
 
-##### What is the number of “reads mapped”? Compare to the number of raw reads from  statistics/raw_reads/reads_stat.txt.
+##### What is the number of “reads mapped”? compare to the number of raw reads from  statitics/raw_reads/reads_stat.txt.
 ##### What is the “average quality” of mapped reads? The number of reads with a mapping quality of zero, “reads MQ0”?
 
 ### SV basic statistics 
@@ -131,15 +130,17 @@ N50: 29994
 ### Number of Phased SNPs
 
 `bcftools view -p  minimap.phased.SNVs.vcf.gz | wc -l`
-### Are there any SNPs in gene XX
+### Are there any SNPs in gene __BRAF__?
+_Note_: gene is located on chromosome 16 starts at 67952369 and ends at 67976758
 
-Bedtools intersect with genes file 
+`bcftools view -r 16:67952369-67976758 minimap.phased.SNVs.vcf.gz`
 
+##### How many of those could not we phase?
+`bcftools view -r 16:67952369-67976758 minimap.phased.SNVs.vcf.gz | bcftools view -H -P | wc -l`
 
+### For the same gene How many phase blocks are there? and what is the phase block number?
 
-* How many phase blocks are in that gene?
-
-Bcftools + awk 
+`bcftools view -r 16:67952369-67976758 minimap.phased.SNVs.vcf.gz | bcftools query -f '[%PS]\n' | sort | uniq -c` # 15 67965575
 
 
 
