@@ -44,9 +44,9 @@ To download same Conda version [here](https://repo.continuum.io/miniconda/Minico
 `conda install bedtools` # for bed files intersection  
 
 ## 	Download Princess
-git clone [https://github.com/MeHelmy/princess.git](https://github.com/MeHelmy/princess.git)
-`chmod +x install.sh`
-`./install.sh`
+git clone [https://github.com/MeHelmy/princess.git](https://github.com/MeHelmy/princess.git)  
+`chmod +x install.sh`  
+`./install.sh`  
 ## 	Test installation 
 `python princess -h`
 # Downloading data 
