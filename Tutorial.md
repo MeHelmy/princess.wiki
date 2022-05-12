@@ -27,12 +27,12 @@ Starting with a capture sample, we will identify SNVs, indels,  SVs, and their h
 Princess was tested on CentOS release 6.7, and Conda version 4.7.12 is installed:
 for more information about [Installing Conda press here](https://bioconda.github.io/user/install.html#install-conda, "Install Conda")
 To download the same Conda version [here](https://repo.continuum.io/miniconda/Miniconda3-4.7.12-Linux-x86_64.sh "Conda 4.7.12"). 
-## 	Create working directory
+## 	Create a working directory
 
 `mkdir princess_tutorial`  
 `cd princess_tutorial `
 
-## 	Create environment 
+## 	Create an environment 
 `conda create --name princess_env python=3.7`
 
 ## 	Install Snakemake  and the tools we will need 
@@ -128,7 +128,7 @@ N50: 29994
 \
 &nbsp;
 
-# So far all the analysis we got is directly from princess, now let us use other tools to get more information about our results.
+# So far all the analysis we got is directly from Princess, now let us use other tools to get more information about our results.
 
 ### Select the heterozygote SNPs, How many are they?
 
@@ -150,7 +150,7 @@ _Note_: gene is located on chromosome 16 starts at 67952369 and ends at 67976758
 `bcftools view -r 16:67952369-67976758 minimap.phased.SNVs.vcf.gz | bcftools query -f '[%PS]\n' | sort | uniq -c` # 15 67965575
 
 
-### Do we identified an SV in this location `5:57679993-57686103`?
+### Do we identify an SV in this location `5:57679993-57686103`?
 
 `bcftools view -r 5:57679993-57686103 minimap.SVs.phased.vcf.gz | less`
 
