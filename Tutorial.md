@@ -24,7 +24,7 @@ Starting with a capture sample, we will identify SNVs, indels,  SVs, and their h
 
 Princess was tested on CentOS release 6.7, Conda version 4.7.12 is installed:
 for more information about [Installing Conda press here](https://bioconda.github.io/user/install.html#install-conda, "Install Conda")
-To download same Conda version [here](https://repo.continuum.io/miniconda/Miniconda3-4.7.12-Linux-x86_64.sh "Conda 4.7.12")*
+To download same Conda version [here](https://repo.continuum.io/miniconda/Miniconda3-4.7.12-Linux-x86_64.sh "Conda 4.7.12")
 
 ## 	Install Conda
 
