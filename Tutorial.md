@@ -88,7 +88,7 @@ N50: 29994
 
 ### Aligning statistics
 
-`cd statitics/minimap`
+`cd statitics/minimap`   
 `cat data.stat| grep ^SN | cut -f 2-`
 
 ##### What is the number of “reads mapped”? Compare to the number of raw reads from  statistics/raw_reads/reads_stat.txt.
