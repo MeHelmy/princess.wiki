@@ -49,10 +49,12 @@ git clone [https://github.com/MeHelmy/princess.git](https://github.com/MeHelmy/p
 ## 	Test installation 
 `python princess -h`
 # Downloading data 
-- downloading the fastq file   
-`wget https://bcm.box.com/shared/static/hqv7ghnncroxcvfzz1k45z12du99v4i0 --output-document  MdaMb231_brPanel_MinION.12.fastq.gz`  
-- in case if you did not manage to run princess and finalize the analysis, here is a copy of the princess final output, you can download and follow up with the tutorial  
-`wget https://bcm.box.com/shared/static/x9ena1gd41p4x12etk60h6j2l8qg29sb --output-document  analysis_finall.tar.gz`  
+- downloading the fastq file 
+`wget https://bcm.box.com/shared/static/hqv7ghnncroxcvfzz1k45z12du99v4i0 --output-document  MdaMb231_brPanel_MinION.12.fastq.gz`
+- in case if you did not manage to run princess and finalize the analysis, here is a copy of the princess final output, you can download and follow up with the tutorial
+`wget https://bcm.box.com/shared/static/x9ena1gd41p4x12etk60h6j2l8qg29sb --output-document  analysis_finall.tar.gz`
+- Extracting files  
+`tar -xf analysis_finall.tar.gz`  
 
 # Running the analysis 
 `python princess all -r ont -d analysis -f hs37d5_mainchr.fa -s  $PWD/MdaMb231_brPanel_MinION.12.fastq.gz -e --printshellcmds --dry-run`
