@@ -57,6 +57,7 @@ git clone [https://github.com/MeHelmy/princess.git](https://github.com/MeHelmy/p
 `tar -xf analysis_finall.tar.gz`  
 
 # Running the analysis 
+__Note__: We used GRCh37  
 `python princess all -r ont -d analysis -f hs37d5_mainchr.fa -s  $PWD/MdaMb231_brPanel_MinION.12.fastq.gz -e --printshellcmds --dry-run`
 
 # Questions
