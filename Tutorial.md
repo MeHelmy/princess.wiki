@@ -27,7 +27,7 @@ Starting with a capture sample, we will identify SNVs, indels,  SVs, and their h
 
 ## 	Create working directory
 
-`mkdir princess_tutorial` 
+`mkdir princess_tutorial`  
 `cd princess_tutorial `
 
 ## 	Create environment 
