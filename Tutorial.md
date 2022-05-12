@@ -132,7 +132,7 @@ N50: 29994
 
 ### Select the heterozygote SNPs, How many are they?
 
-`cd analysis/result`
+`cd analysis/result`  
 `bcftools view -v snps -i 'GT="het"'  minimap.phased.SNVs.vcf.gz | wc -l` # ~25079
 ### Number of Phased SNPs
 
