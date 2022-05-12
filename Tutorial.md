@@ -24,9 +24,9 @@ Starting with a capture sample, we will identify SNVs, indels,  SVs, and their h
 
 
 ## 	Install Conda
-Princess was tested on CentOS release 6.7, Conda version 4.7.12 is installed:
+Princess was tested on CentOS release 6.7, and Conda version 4.7.12 is installed:
 for more information about [Installing Conda press here](https://bioconda.github.io/user/install.html#install-conda, "Install Conda")
-To download same Conda version [here](https://repo.continuum.io/miniconda/Miniconda3-4.7.12-Linux-x86_64.sh "Conda 4.7.12"). 
+To download the same Conda version [here](https://repo.continuum.io/miniconda/Miniconda3-4.7.12-Linux-x86_64.sh "Conda 4.7.12"). 
 ## 	Create working directory
 
 `mkdir princess_tutorial`  
@@ -39,7 +39,7 @@ To download same Conda version [here](https://repo.continuum.io/miniconda/Minico
 `conda activate princess_env`  
 `conda install snakemake=5.7.1`  
 `conda install pyyaml`  
-`conda install bcftools` # for SNVs and SVs in depth analysis  
+`conda install bcftools` # for SNVs and SVs in-depth analysis  
 `conda install bedtools` # for bed files intersection  
 
 ## 	Download Princess
@@ -82,7 +82,7 @@ awk '{print $(NF)}' sv.benchmark.txt
 ### What do you learn from the statistics output?
 #### How many reads, bases, mean read length, and max read?
 
-`cd statistics/raw_reads`
+`cd statistics/raw_reads`  
 `cat reads_stat.txt`
 ~~~
 Reads: 28396
@@ -104,11 +104,11 @@ N50: 29994
 ### SV basic statistics 
 
 `cd statitics/sv`
-##### What is the distribution of SV sizes and how many Deletion (DEL) with sizes between  1000-10000bp
+##### What is the distribution of SV sizes, and how many Deletion (DEL) with sizes between  1000-10000bp
 
 `cat data.stat`
 
-##### How many deletions were detected in chromosome 5?
+##### How many deletions detected in chromosome 5?
 
 `cat data.stat_CHR`
 
