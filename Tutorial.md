@@ -17,7 +17,7 @@ Starting with a capture sample, we will identify SNVs, indels,  SVs, and their h
 
 
 
-* Some essential experience with the Linux system and command line will be required
+* Basic experience with the Linux system and command line will be helpful.
 
 
 # Installation
@@ -51,7 +51,7 @@ git clone [https://github.com/MeHelmy/princess.git](https://github.com/MeHelmy/p
 # Downloading data 
 - downloading the fastq file 
 `wget https://bcm.box.com/shared/static/hqv7ghnncroxcvfzz1k45z12du99v4i0 --output-document  MdaMb231_brPanel_MinION.12.fastq.gz`
-- in case if you did not manage to run Princess and finalize the analysis, here is a copy of the Princess final output, you can download and follow up with the tutorial
+- In case you didn't manage to run Princess and finalize the analysis, here is a copy of the Princess final output, you can download and follow up with the tutorial
 `wget https://bcm.box.com/shared/static/x9ena1gd41p4x12etk60h6j2l8qg29sb --output-document  analysis_finall.tar.gz`
 - Extracting files  
 `tar -xf analysis_finall.tar.gz`  
@@ -143,7 +143,7 @@ _Note_: gene is located on chromosome 16 starts at 67952369 and ends at 67976758
 
 `bcftools view -r 16:67952369-67976758 minimap.phased.SNVs.vcf.gz`
 
-##### How many of those could not we phase?
+##### How many of those we could not phase?
 `bcftools view -r 16:67952369-67976758 minimap.phased.SNVs.vcf.gz | bcftools view -H -P | wc -l`
 
 ### For the same gene, How many phase blocks are there? And what is the phase block number?
