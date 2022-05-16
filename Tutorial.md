@@ -168,7 +168,7 @@ If you identified SV in the previous location, try to take a look in the IGV usi
 * Variant QC (Number of SVs, SNVs, Indels, substitutions vs. indels count)
 * Calling variants, SVs, SNVs, and indels
 * Phasing variants
-* count heterozygote vs. homozygous variant
-* select only phased variant
+* Count heterozygote vs. homozygous variant
+* Select only phased variant
 * The number of variants per gene and how many phased variants are there.
-* detecting SVs per region/gene
+* Detecting SVs per region/gene
