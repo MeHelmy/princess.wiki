@@ -159,3 +159,16 @@ _Note_: gene is located on chromosome 16 starts at 67952369 and ends at 67976758
 
 ___Bonus___: 
 If you identified SV in the previous location, try to take a look in the IGV using the bam file `minimap.hap.bam` and color reads by tag `HP`
+
+---
+So far, what have we learned?
+Installing Princess
+Running Princess for a comprehensive sample analysis 
+QC for raw reads (number of reads, bases, max read length, N50, etc...)
+Variant QC (Number of SVs, SNVs, Indels, substitutions vs. indels count )
+Calling variants, SVs, SNVs, and indels
+Phasing variants
+count heterzygot vs. homozygot varaint
+select only phased variant
+The number of variants per gene and how many phased variants are there.
+detecting SVs per region/gene
