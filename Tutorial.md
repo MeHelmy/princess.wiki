@@ -165,7 +165,7 @@ If you identified SV in the previous location, try to take a look in the IGV usi
 * Installing Princess
 * Running Princess for a comprehensive sample analysis 
 * QC for raw reads (number of reads, bases, max read length, N50, etc...)
-* Variant QC (Number of SVs, SNVs, Indels, substitutions vs. indels count)
+* Variant QC (Number of SVs, SNVs, and Indels)
 * Calling variants, SVs, SNVs, and indels
 * Phasing variants
 * Count heterozygote vs. homozygous variant
