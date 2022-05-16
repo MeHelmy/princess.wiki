@@ -25,8 +25,8 @@ Starting with a capture sample, we will identify SNVs, indels,  SVs, and their h
 
 ## 	Install Conda
 Princess was tested on CentOS release 6.7, and Conda version 4.7.12 is installed:
-for more information about [Installing Conda press here](https://bioconda.github.io/user/install.html#install-conda, "Install Conda")
-To download the same Conda version [here](https://repo.continuum.io/miniconda/Miniconda3-4.7.12-Linux-x86_64.sh "Conda 4.7.12"). 
+for more information about [Installing Conda press here.](https://bioconda.github.io/user/install.html#install-conda, "Install Conda")
+To download the same Conda version [here.](https://repo.continuum.io/miniconda/Miniconda3-4.7.12-Linux-x86_64.sh "Conda 4.7.12"). 
 ## 	Create a working directory
 
 `mkdir princess_tutorial`  
@@ -161,14 +161,14 @@ ___Bonus___:
 If you identified SV in the previous location, try to take a look in the IGV using the bam file `minimap.hap.bam` and color reads by tag `HP`
 
 ---
-So far, what have we learned?
-Installing Princess
-Running Princess for a comprehensive sample analysis 
-QC for raw reads (number of reads, bases, max read length, N50, etc...)
-Variant QC (Number of SVs, SNVs, Indels, substitutions vs. indels count )
-Calling variants, SVs, SNVs, and indels
-Phasing variants
-count heterzygot vs. homozygot varaint
-select only phased variant
-The number of variants per gene and how many phased variants are there.
-detecting SVs per region/gene
+## So far, what have we learned?
+* Installing Princess
+* Running Princess for a comprehensive sample analysis 
+* QC for raw reads (number of reads, bases, max read length, N50, etc...)
+* Variant QC (Number of SVs, SNVs, Indels, substitutions vs. indels count)
+* Calling variants, SVs, SNVs, and indels
+* Phasing variants
+* count heterozygote vs. homozygous variant
+* select only phased variant
+* The number of variants per gene and how many phased variants are there.
+* detecting SVs per region/gene
