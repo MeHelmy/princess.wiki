@@ -72,13 +72,13 @@ statistics
  
 ### In the ‘benchmark/align/minimap’ directory, can you identify the run time of the mapping process?
 
-awk '{print $2}' stat.benchmark.txt
+`awk '{print $2}' stat.benchmark.txt`
 
 ### In the directory ‘benchmark/sv/minimap’ can you detect the run time of Sniffles and the CPU time?
 
-awk '{print $2}' sv.benchmark.txt
+`awk '{print $2}' sv.benchmark.txt`  
 
-awk '{print $(NF)}' sv.benchmark.txt
+`awk '{print $(NF)}' sv.benchmark.txt`
 
 ### What do you learn from the statistics output?
 #### How many reads, bases, mean read length, and max read?
