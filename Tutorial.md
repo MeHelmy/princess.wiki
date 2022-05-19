@@ -74,7 +74,7 @@ statistics
 
 `awk '{print $2}' stat.benchmark.txt`
 
-### In the directory ‘benchmark/sv/minimap’ can you detect the run time of Sniffles and the CPU time?
+### In the directory `benchmark/sv/minimap` can you detect the run time of Sniffles and the CPU time?
 
 `awk '{print $2}' sv.benchmark.txt`  
 
