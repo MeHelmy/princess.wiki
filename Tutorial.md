@@ -70,7 +70,7 @@ result
 snake_log
 statistics
  
-### In the ‘benchmark/align/minimap’ directory, can you identify the run time of the mapping process?
+### In the `benchmark/align/minimap` directory, can you identify the run time of the mapping process?
 
 `awk '{print $2}' stat.benchmark.txt`
 
